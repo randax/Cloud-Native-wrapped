@@ -17,7 +17,7 @@ The foundation's own community work (oversight, advisory groups, mentoring, land
 _Avoid_: Foundation project, CNCF org
 
 **Contribution**:
-Public activity by a **Contributor** in a repo belonging to a **Project** or to **CNCF Community**; copies of other code (forks, mirrors) never count.
+A pull request opened, a pull request reviewed, or an issue opened by a **Contributor** in a repo belonging to a **Project** or to **CNCF Community**; copies of other code (forks, mirrors) never count. Commits are not Contributions.
 _Avoid_: Activity, event, commit (when meaning all kinds)
 
 **Recap**:
